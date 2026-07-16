@@ -9,7 +9,7 @@
 	"r2_buckets": [
 		{
 			"binding": "R2_MEDIA",
-			"bucket_name": "astro-media"
+			"bucket_name": "penahub-assets"
 		}
 	],
 	"vars": {
